@@ -20,4 +20,5 @@ public class PersonnelRequestDTO {
     private String principalNote;
     private String principalSignature;
     private LocalDateTime principalSignatureDate; // Thời gian Hiệu trưởng ký duyệt
+    private boolean hasSignedPdf;
 }
